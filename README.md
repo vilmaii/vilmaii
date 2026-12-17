@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 🌿
+# Hi, I'm Vilma 🌿
 
 ### Curious by nature. Analytical by mindset. Creative by perspective.
 
